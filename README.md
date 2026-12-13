@@ -36,3 +36,6 @@ Used to grasp the concept of GET, POST Request, query parameters. Learn raw SQL 
 ###calculator.py
 ###GET&Post_request.py
 ###RawSQL.py
+
+
+Learning Auth and JWT!! 
