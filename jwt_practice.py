@@ -21,7 +21,6 @@ def create_access_token(data: dict, expires_delta: timedelta = timedelta(minutes
 
 
 #decode and verify
-
 def decode_access_token(token: str) -> dict:
     try:
         decode_payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
